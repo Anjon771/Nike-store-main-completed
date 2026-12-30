@@ -1,129 +1,60 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- google fonts api -->
-    <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300&display=swap" rel="stylesheet">
-    
-    <!-- Favicon -->
-    <link rel="apple-touch-icon" sizes="180x180" href="images/favicon/apple-touch-icon.png">
-    <link rel="icon" type="image/png" sizes="32x32" href="images/favicon/favicon-32x32.png">
-    <link rel="icon" type="image/png" sizes="16x16" href="images/favicon/favicon-16x16.png">
-    <link rel="manifest" href="images/favicon/site.webmanifest">
-
-    <title>Nike</title>
-    <link rel="stylesheet" href="style.css">
+<script>document.documentElement.classList.add("js")</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lid Off | The best five seconds</title>
+<meta name="description" content="A shoe page where a box opens as you scroll and three shoes come out, one after the other.">
+<link rel="icon" href="img/red.webp">
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <section class="cards">
-        <div class="card js-tilt" data-tilt>
-            <div class="banner">
-                <h2>
-                    Nike
-                    <br>
-                    All Star
-                </h2>
-            </div>
-            <img src="images/shoe1.png" alt="shoe" class="pop">
-            <div class="content">
-                <div class="details">
-                    <h5>
-                        Product Details
-                    </h5>
-                    <small>Color: Cherry Red</small>
-                    <small>Material: Cotton Canvas</small>
-                    <small>Product Code: 5698586</small>
-                </div>
-                <div class="sizes">
-                    <h5>Select Your Size</h5>
-                    <ul>
-                        <li class="size">9</li>
-                        <li class="size">9.5</li>
-                        <li class="size">10</li>
-                        <li class="size">11</li>
-                    </ul>
-                </div>
-                <button class="cart pop">
-                    <span>Add to Cart</span>
-                    <span>$99</span>
-                </button>
-            </div>
-        </div>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="brand" href="#main">Lid Off</a>
+  <nav aria-label="Main"><a href="#make">The box</a><a href="#menu">Shoes</a><a href="#about">The smell</a><a href="#find">Sending back</a></nav>
+  <button id="open" type="button"></button>
+</div></header>
+<main id="main">
+<section class="hero" id="hero"><div class="stage">
+<i class="band"></i>
+  <h1><span><i>The best</i></span> <span><i>five seconds</i></span></h1>
+  <div class="prod"><img src="img/red.webp" alt="A red canvas high top with flying laces" width="1000" height="846"></div>
+  <div class="say"><p>We only sell three shoes. Each one is worth opening slowly.</p><a class="btn" href="#menu">See all three</a></div>
+</div></section>
 
+<section class="make" id="make"><div class="pin"><div class="wrap two">
+  <div class="show" aria-hidden="true"><div class="boxed"><div class="rise3"><img src="img/red.webp" alt="" width="1000" height="846"><img src="img/black.webp" alt="" width="969" height="825"><img src="img/lime.webp" alt="" width="1000" height="675"></div><div class="back"></div><div class="paper"><i></i><i></i><i></i></div><div class="front"><b id="lab">No. 1</b></div><div class="lid"></div></div></div>
+  <div><h2>Open it</h2><ol id="steps">
+    <li><h3>Lift the lid</h3><p>Slowly. You only get to do this once.</p></li>
+    <li><h3>Number one, red</h3><p>Canvas, long laces, a little loud.</p></li>
+    <li><h3>Number two, black</h3><p>Mesh and air. It makes no noise on stairs.</p></li>
+    <li><h3>Number three, lime</h3><p>For the gym, or for being found.</p></li>
+  </ol></div>
+</div></div></section>
 
-        <div class="card js-tilt" data-tilt>
-            <div class="banner">
-                <h2>
-                    Nike
-                    <br>
-                    Lunar Change
-                </h2>
-            </div>
-            <img src="images/shoe2.png" alt="shoe" class="pop">
-            <div class="content">
-                <div class="details">
-                    <h5>
-                        Product Details
-                    </h5>
-                    <small>Color: Pure Black</small>
-                    <small>Material: Mesh Synthetic</small>
-                    <small>Product Code: 2648586</small>
-                </div>
-                <div class="sizes">
-                    <h5>Select Your Size</h5>
-                    <ul>
-                        <li class="size">9</li>
-                        <li class="size">9.5</li>
-                        <li class="size">10</li>
-                        <li class="size">11</li>
-                    </ul>
-                </div>
-                <button class="cart pop">
-                    <span>Add to Cart</span>
-                    <span>$199</span>
-                </button>
-            </div>
-        </div>
+<section class="menu" id="menu"><div class="wrap"><h2 class="rise">All three</h2><div id="filter" role="group" aria-label="Filter"></div><ul id="list"></ul></div></section>
 
-
-        <div class="card js-tilt" data-tilt>
-            <div class="banner">
-                <h2>
-                    Nike
-                    <br>
-                    SuperRep Go
-                </h2>
-            </div>
-            <img src="images/shoe3.png" alt="shoe" class="pop">
-            <div class="content">
-                <div class="details">
-                    <h5>
-                        Product Details
-                    </h5>
-                    <small>Color: Lime Green</small>
-                    <small>Material: Mesh Synthetic</small>
-                    <small>Product Code: 3498586</small>
-                </div>
-                <div class="sizes">
-                    <h5>Select Your Size</h5>
-                    <ul>
-                        <li class="size">9</li>
-                        <li class="size">9.5</li>
-                        <li class="size">10</li>
-                        <li class="size">11</li>
-                    </ul>
-                </div>
-                <button class="cart pop">
-                    <span>Add to Cart</span>
-                    <span>$149</span>
-                </button>
-            </div>
-        </div>
-    </section>
-
-    <script src="main.js"></script>
-    <script src="tilt.js"></script>
+<section class="about" id="about"><div class="wrap two">
+  <div><h2 class="rise">You know the smell</h2><p class="rise">Glue, rubber, new paper. Nobody has made a candle of it that works.</p><p class="rise">We pack every pair by hand, with the laces already in. It takes four minutes and we like it.</p></div>
+  <div class="pic2 rise"><img src="img/black.webp" alt="A black trainer with one lace standing up" width="969" height="825" loading="lazy"></div>
+</div></section>
+<section class="info" id="find"><div class="wrap two">
+  <div class="pic2 rise"><img src="img/lime.webp" alt="A lime green training shoe" width="1000" height="675" loading="lazy"></div>
+  <div><h2 class="rise">Not the one?</h2><p class="rise">Put the lid back on and send it to us within thirty days. We pay for the post and we do not ask why.</p><p class="rise"><a class="btn" href="#menu">Choose a pair</a></p></div>
+</div></section>
+</main>
+<footer>
+<p class="word" aria-hidden="true" style="font-size:min(28vw,448px)"><span style="--i:0">O</span><span style="--i:1">p</span><span style="--i:2">e</span><span style="--i:3">n</span></p><div class="wrap foot"><p>Keep the box for the cat.</p>
+  <p>This is a demo website. Prices and orders are examples.<br>Redesigned by <a href="https://github.com/Anjon771">Anjon</a></p>
+</div></footer>
+<dialog id="cart" aria-labelledby="ct"><h2 id="ct">Your basket</h2><ul id="rows"></ul>
+  <p class="total"><span>Total</span><span id="sum"></span></p>
+  <div class="acts"><button class="btn" id="pay" type="button">Place order</button><button id="shut" type="button">Close</button></div>
+  <p id="done" role="status"></p></dialog>
+<script src="data.js"></script>
+<script src="shop.js"></script>
+<script src="motion.js"></script>
 </body>
 </html>
